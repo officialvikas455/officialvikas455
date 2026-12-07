@@ -95,7 +95,7 @@
 
 ---
 
-## 📊 GitHub Analytics & Streak
+## 📊 GitHub Analytics, Streak & Trophies
 
 <div align="center">
 
@@ -109,6 +109,12 @@
 </p>
 
 <br/>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
+  <img src="https://github-profile-trophy.vercel.app/?username=officialvikas455&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=4" alt="GitHub Trophies"/>
+</a>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/officialvikas455/officialvikas455/output/github-contribution-grid-snake-dark.svg">
